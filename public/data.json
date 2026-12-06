@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-05T11:22:16.734918+00:00",
+  "lastUpdated": "2026-12-06T11:03:52.501242+00:00",
   "claude": {
-    "totalMessages": 174490,
-    "totalTokens": 40239219289,
-    "activeDays": 287,
+    "totalMessages": 174493,
+    "totalTokens": 40241840484,
+    "activeDays": 288,
     "dailyActivity": [
       {
         "date": "2025-11-03",
@@ -2009,10 +2009,17 @@
       },
       {
         "date": "2026-12-05",
+        "messageCount": 3,
+        "sessionCount": 0,
+        "toolCallCount": 0,
+        "tokenCount": 931648
+      },
+      {
+        "date": "2026-12-06",
         "messageCount": 0,
         "sessionCount": 0,
         "toolCallCount": 0,
-        "tokenCount": 309614
+        "tokenCount": 1999161
       }
     ]
   },
