@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-06T11:03:52.501242+00:00",
+  "lastUpdated": "2026-12-07T11:00:14.936878+00:00",
   "claude": {
-    "totalMessages": 174493,
-    "totalTokens": 40241840484,
-    "activeDays": 288,
+    "totalMessages": 180222,
+    "totalTokens": 40267485039,
+    "activeDays": 289,
     "dailyActivity": [
       {
         "date": "2025-11-03",
@@ -1974,52 +1974,59 @@
       },
       {
         "date": "2026-11-30",
-        "messageCount": 1577,
-        "sessionCount": 13,
-        "toolCallCount": 722,
+        "messageCount": 2400,
+        "sessionCount": 14,
+        "toolCallCount": 953,
         "tokenCount": 1291688794
       },
       {
         "date": "2026-12-01",
-        "messageCount": 53,
-        "sessionCount": 0,
-        "toolCallCount": 0,
+        "messageCount": 2215,
+        "sessionCount": 8,
+        "toolCallCount": 878,
         "tokenCount": 1354347302
       },
       {
         "date": "2026-12-02",
-        "messageCount": 28,
-        "sessionCount": 0,
-        "toolCallCount": 0,
+        "messageCount": 1276,
+        "sessionCount": 3,
+        "toolCallCount": 330,
         "tokenCount": 245912672
       },
       {
         "date": "2026-12-03",
-        "messageCount": 29,
-        "sessionCount": 0,
-        "toolCallCount": 0,
-        "tokenCount": 41846324
+        "messageCount": 763,
+        "sessionCount": 10,
+        "toolCallCount": 167,
+        "tokenCount": 41876345
       },
       {
         "date": "2026-12-04",
-        "messageCount": 18,
-        "sessionCount": 0,
-        "toolCallCount": 0,
+        "messageCount": 735,
+        "sessionCount": 5,
+        "toolCallCount": 203,
         "tokenCount": 108033047
       },
       {
         "date": "2026-12-05",
-        "messageCount": 3,
+        "messageCount": 15,
         "sessionCount": 0,
-        "toolCallCount": 0,
+        "toolCallCount": 2,
         "tokenCount": 931648
       },
       {
         "date": "2026-12-06",
+        "messageCount": 33,
+        "sessionCount": 0,
+        "toolCallCount": 0,
+        "tokenCount": 18407385
+      },
+      {
+        "date": "2026-12-07",
         "messageCount": 0,
         "sessionCount": 0,
         "toolCallCount": 0,
-        "tokenCount": 1999161
+        "tokenCount": 9206310
       }
     ]
   },
